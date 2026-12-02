@@ -1,4 +1,4 @@
-## DeskAgent
+### DeskAgent
 
 Desktop-агент с LangGraph и сменными локальными и API LLM-провайдерами.
 
